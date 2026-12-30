@@ -4,6 +4,12 @@ Lampu meja LED strip otomatis berbasis ATmega328P (Tugas Besar Dasar Mikrokomput
 Lampu menyala otomatis berdasarkan intensitas cahaya ruangan (LDR, input analog) dan
 keberadaan pengguna (sensor jarak), dengan tampilan status di LCD.
 
+## Lihat online
+
+- [Situs utama](https://ladishash.github.io/lampu-meja-otomatis/)
+- [Layout PCB bolong 38×80](https://ladishash.github.io/lampu-meja-otomatis/designs/pcb-layout.html)
+- [Model 3D maket meja](https://ladishash.github.io/lampu-meja-otomatis/designs/desk-3d-model.html)
+
 ## Isi repositori
 
 | Folder | Isi |
