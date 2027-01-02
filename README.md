@@ -1,8 +1,8 @@
 # Lampu Meja LED Strip Otomatis
 
 Lampu meja LED strip otomatis berbasis ATmega328P (Tugas Besar Dasar Mikrokomputer 2026).
-Lampu menyala otomatis berdasarkan intensitas cahaya ruangan (LDR, input analog) dan
-keberadaan pengguna (sensor jarak), dengan tampilan status di LCD.
+Lampu menyala otomatis berdasarkan intensitas cahaya ruangan (LDR, input analog) dengan
+ambang yang diatur potensiometer, dan status ditampilkan di LCD.
 
 ## Lihat online
 
